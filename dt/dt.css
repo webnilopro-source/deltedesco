@@ -1,0 +1,17 @@
+/* Compléments Del Tedesco au design Roudié */
+.oxy-rich-text ul.dt-list { margin: .5em 0 1em; padding-left: 1.2em; list-style: disc; }
+.oxy-rich-text ul.dt-list li { margin: .35em 0; }
+ul.dt-jobs { list-style: none; margin: 1.5rem auto 0; padding: 0; max-width: 760px; width: 100%; border-top: 1px solid rgba(33, 59, 122, .2); }
+ul.dt-jobs li { display: flex; justify-content: space-between; gap: 1rem; padding: 1.1rem .25rem; border-bottom: 1px solid rgba(33, 59, 122, .2); font-family: Montserrat, sans-serif; color: #213b7a; }
+ul.dt-jobs li span:first-child { font-weight: 700; text-transform: uppercase; }
+ul.dt-jobs li span:last-child { color: #1b6fb5; font-weight: 500; }
+
+/* Carrousels des fiches : photo entière visible */
+.slider-single .slick-slide img{width:100%;height:422px;max-height:none;object-fit:contain;background:#0c1939}
+.slider-nav .slick-slide img{object-fit:contain;background:#0c1939}
+/* Formulaire Netlify */
+.dt-form input:not([type=checkbox]):not([type=submit]),.dt-form select,.dt-form textarea{width:100%}
+#text_block-461-951{color:#1b6fb5!important}
+/* Chargement : pas d'empilement des grandes photos avant le démarrage du diaporama */
+.slider-accueil:not(.slick-initialized) > .slide ~ .slide{display:none}
+.slider-accueil:not(.slick-initialized) > .slide{min-height:600px;position:relative}
